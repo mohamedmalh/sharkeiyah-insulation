@@ -14,6 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-180.png">
 <style>
 :root{--ink:#0f172a;--muted:#5b6673;--line:#e2e8ef;--navy:#0b2f4e;--teal:#12617f}
 *{box-sizing:border-box}
@@ -23,6 +25,14 @@ a{color:inherit;text-decoration:none}
 svg{display:block}
 .wrap{max-width:520px;margin:0 auto;padding:0 14px}
 .hero{background:linear-gradient(135deg,#092a45 0%,#11516f 55%,#15748f 100%);padding:16px 0 46px}
+.brand{display:flex;align-items:center;padding:2px 0 14px}
+.brand img{height:46px;width:auto;display:block}
+.hlband{background:#fff;padding:24px 0 2px}
+.hl{margin:0;font-size:23px;line-height:1.5;font-weight:700;color:#0b3d63}
+.hl .l2{display:block}
+.hl b{color:#b1580f;white-space:nowrap}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:13px;background:#e7edf4;box-shadow:0 3px 10px rgba(11,47,78,.08)}
 .searchbar{display:flex;align-items:center;gap:10px;height:48px;padding:0 15px;border-radius:999px;background:#fff;box-shadow:0 8px 22px rgba(4,20,34,.28)}
 .searchbar .q{flex:1;font-size:15px;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ico{width:19px;height:19px;flex:0 0 auto;color:#64748b}
@@ -108,6 +118,9 @@ h1.biz{font-size:20px;line-height:1.5;margin:0 0 6px;font-weight:700;color:#0b3d
 
 <header class="hero">
   <div class="wrap">
+    <div class="brand">
+      <img src="assets/logo-lockup-reverse.png" alt="شركة عوازل أسطح الشرقية" width="175" height="46">
+    </div>
     <div class="searchbar" role="search" aria-label="بحث">
       <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
       <span class="q">عزل أسطح الدمام</span>
@@ -139,6 +152,12 @@ h1.biz{font-size:20px;line-height:1.5;margin:0 0 6px;font-weight:700;color:#0b3d
     </article>
   </div>
 
+  <section class="band hlband">
+    <div class="wrap">
+      <h2 class="hl">سطحك يسرّب؟<span class="l2">نعزله بضمان <b>10 سنوات</b></span></h2>
+    </div>
+  </section>
+
   <section class="band band-a">
     <div class="wrap sec">
       <h2>خدمات عزل الأسطح</h2>
@@ -149,6 +168,18 @@ h1.biz{font-size:20px;line-height:1.5;margin:0 0 6px;font-weight:700;color:#0b3d
         <div class="svc"><span class="sico t-amber"><svg aria-hidden="true"><use href="#i-warehouse"/></svg></span><span>عوازل أسطح مستودعات</span></div>
         <div class="svc"><span class="sico t-slate"><svg aria-hidden="true"><use href="#i-sheeting"/></svg></span><span>عوازل أسطح شينكو</span></div>
         <div class="svc"><span class="sico t-rose"><svg aria-hidden="true"><use href="#i-hangar"/></svg></span><span>عوازل أسطح هناجر</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap sec">
+      <h2>من شغلنا في الدمام والمنطقة الشرقية</h2>
+      <div class="gal">
+        <img src="assets/work-01.jpg" alt="سطح أبيض معزول بجوار سلم وخزان ماء" width="720" height="720" loading="lazy">
+        <img src="assets/work-02.jpg" alt="سطح معزول بلون أزرق فاتح مع وحدات تكييف" width="720" height="720" loading="lazy">
+        <img src="assets/work-03.jpg" alt="سطح أبيض معزول مع بلوك خرساني وأطباق" width="720" height="720" loading="lazy">
+        <img src="assets/work-04.jpg" alt="سطح معزول مع مواسير تصريف" width="720" height="720" loading="lazy">
       </div>
     </div>
   </section>
